@@ -1,0 +1,10 @@
+{
+  "name": "ai-company",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nabta - a houseplant shop run by four AI agents. Bilingual AR/EN demo, no build step.",
+  "scripts": {
+    "test": "node test/engine.test.mjs"
+  },
+  "type": "module"
+}

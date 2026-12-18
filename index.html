@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نبتة — شركة يشغّلها فريق من الذكاء الاصطناعي | Nabta</title>
+<meta name="description" content="نبتة: متجر نباتات داخلية في القاهرة، فريق العمل فيه أربعة موظفين من الذكاء الاصطناعي — مبيعات، خدمة عملاء، محتوى، ومتابعة — يعملون على نفس بيانات العمل. شاهدهم وهم يتعاملون مع الاستفسارات لحظة بلحظة.">
+<meta name="theme-color" content="#0f2e24">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f2e24'/%3E%3Cpath d='M32 48V26' stroke='%237dd3a8' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 30c0-9 6-15 14-15 0 9-6 15-14 15Z' fill='%234ade80'/%3E%3Cpath d='M32 36c0-8-5-13-12-13 0 8 5 13 12 13Z' fill='%2386efac'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="26" height="26"><path d="M32 50V26" stroke="#7dd3a8" stroke-width="4" stroke-linecap="round"/><path d="M32 30c0-9 6-15 14-15 0 9-6 15-14 15Z" fill="#4ade80"/><path d="M32 37c0-8-5-13-12-13 0 8 5 13 12 13Z" fill="#86efac"/></svg>
+      </span>
+      <div class="bname">
+        <b data-i18n="brand">نبتة</b>
+        <small data-i18n="brandSub">شركة نباتات داخلية · القاهرة</small>
+      </div>
+    </div>
+    <div class="topact">
+      <span class="live"><i></i><span data-i18n="live">الفريق شغّال الآن</span></span>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1 data-i18n="h1">شركة كاملة، موظفوها أربعة وكلهم ذكاء اصطناعي.</h1>
+    <p data-i18n="lede">كل واحد له وظيفة واحدة فقط: المبيعات تجيب العملاء، خدمة العملاء ترد عليهم، المحتوى ينشر باسم الشركة، والمتابعة تحرّك الصفقات. الأربعة شغّالين على نفس البيانات، وده اللي بيخلّيهم يسلّموا الشغل لبعض من غير ما حد يكتب لهم إيه يعملوا.</p>
+    <div class="heroact">
+      <button class="btn primary" id="newEnq" type="button" data-i18n="newEnq">وصّل استفسار جديد</button>
+      <button class="btn" id="playBtn" type="button" aria-pressed="true"><span id="playTxt" data-i18n="pause">إيقاف مؤقت</span></button>
+    </div>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="أرقام اليوم"></section>
+
+  <main class="grid">
+    <section class="panel agents" aria-labelledby="agentsT">
+      <div class="phead">
+        <h2 id="agentsT" data-i18n="team">الفريق</h2>
+        <button class="link" id="clearFilter" type="button" hidden data-i18n="showAll">اعرض الكل</button>
+      </div>
+      <div class="agentgrid" id="agents"></div>
+    </section>
+
+    <section class="panel inbox" aria-labelledby="inboxT">
+      <div class="phead">
+        <h2 id="inboxT" data-i18n="inbox">صندوق الاستفسارات المشترك</h2>
+        <span class="count" id="inboxCount"></span>
+      </div>
+      <p class="hint" data-i18n="footerNote">كل استفسار بيتحوّل للموظف الصح حسب اللي العميل عايزه.</p>
+      <ul class="enqs" id="enqs"></ul>
+    </section>
+
+    <section class="panel feed" aria-labelledby="feedT">
+      <div class="phead">
+        <h2 id="feedT" data-i18n="feed">سجل النشاط</h2>
+        <span class="count" id="feedCount"></span>
+      </div>
+      <ol class="acts" id="acts"></ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p data-i18n="foot">بيانات تجريبية لشركة افتراضية. لا يوجد عملاء حقيقيون ولا رسائل تُرسل، وقرارات الموظفين تتنفّذ داخل الصفحة نفسها.</p>
+    <p class="sig">Nabta · <span data-i18n="built">نظام تشغيل شركة يعمل بالذكاء الاصطناعي</span></p>
+  </footer>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
